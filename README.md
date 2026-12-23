@@ -1,43 +1,19 @@
-<h1 align="center">Hey 👋What's Up?</h1>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tolaj/Tolaj/main/assets/hero-dark.svg"><img src="https://raw.githubusercontent.com/Tolaj/Tolaj/main/assets/hero-light.svg" alt="Hi, I'm Swapnil. I build every layer, from the first click to the database. A cream cat asleep on a server flicks his tail, a request runs through React, FastAPI, LangChain and PostgreSQL, and a fish comes back." width="100%"></picture>
 
-###
+<!-- To change the board, edit board.md. The drawing updates itself. -->
+<a href="https://github.com/Tolaj/Tolaj/blob/main/board.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tolaj/Tolaj/main/assets/board-dark.svg"><img src="https://raw.githubusercontent.com/Tolaj/Tolaj/main/assets/board-light.svg" alt="Notice board: I'm job hunting!: Full-stack, backend or AI. Anywhere in the US. / Cuecast is live: Record your screen. The video stays with you. / Windcraft wants you: It's open source. Pull requests welcome. / Catch your train: NJNavigator plans NJ and NYC trips. / Copy here, paste there: Clipboard Sync is out, fully encrypted. / Say hi: Got a question or an idea? My inbox is open. To do: done, Finish my master's, done, Open source Windcraft, done, Ship a Figma plugin, done, Launch Cuecast, Put cuecast-mcp on npm, Record more demos, Join your team." width="100%"></picture></a>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts" height="60" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nextjs" height="60" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="60" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original.svg" height="60" alt="storybook logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=graphql" height="60" alt="graphql logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=go" height="60" alt="go logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=rust" height="60" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=nestjs" height="60" alt="nestjs logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=aws" height="60" alt="amazonwebservices logo"  />
-</div>
+### Hiring? Here's the 30-second version
 
-###
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tolaj/Tolaj/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Tolaj/Tolaj/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Tolaj/Tolaj/output/pacman-contribution-graph.svg">
-</picture>
+<table>
+  <tr><td><b>Looking for</b></td><td>Full-time full-stack, backend or AI engineering roles, anywhere in the US</td></tr>
+  <tr><td><b>Experience</b></td><td>3+ years building backend and cloud systems at Kitcoek and Recibo</td></tr>
+  <tr><td><b>Results</b></td><td><b>38%</b> fewer manual support queries · <b>3x</b> the concurrent users · <b>50+ hours</b> of manual work removed a month</td></tr>
+  <tr><td><b>Stack</b></td><td>Python, TypeScript, Node.js, React, Next.js, PostgreSQL, MongoDB, AWS, Docker</td></tr>
+  <tr><td><b>Degree</b></td><td>M.S. Computer Science, Stevens Institute of Technology, 2026</td></tr>
+  <tr><td><b>Read my code</b></td><td><a href="https://github.com/Tolaj/cuecast/blob/main/packages/core/src/transfer/sender.ts">Sending large videos browser to browser</a> · <a href="https://github.com/Tolaj/windcraft/blob/main/src/services/design-spec.service.js">Edits that never overwrite a newer change</a></td></tr>
+</table>
 
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/output/pacman-contribution-graph.svg">
-</picture>
-
-###
+<a href="mailto:swapnilkjadhav07@gmail.com?subject=Saw%20your%20GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tolaj/Tolaj/main/assets/btn-email-dark.svg"><img src="https://raw.githubusercontent.com/Tolaj/Tolaj/main/assets/btn-email-light.svg" alt="Email me" height="46"></picture></a>
+<a href="https://github.com/Tolaj/Tolaj/blob/main/Swapnil_Jadhav_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tolaj/Tolaj/main/assets/btn-resume-dark.svg"><img src="https://raw.githubusercontent.com/Tolaj/Tolaj/main/assets/btn-resume-light.svg" alt="See my resume" height="46"></picture></a>
+<a href="https://www.linkedin.com/in/swapniljadhav05"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tolaj/Tolaj/main/assets/btn-linkedin-dark.svg"><img src="https://raw.githubusercontent.com/Tolaj/Tolaj/main/assets/btn-linkedin-light.svg" alt="LinkedIn" height="46"></picture></a>
