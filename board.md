@@ -7,16 +7,15 @@ To do:   "- [ ] task" or "- [x] finished task". The first 9 are shown.
 ## Notices
 - I'm job hunting! | Full-stack, backend or AI. Anywhere in the US.
 - Cuecast is live | Record your screen. The video stays with you.
-- Windcraft wants you | It's open source. Pull requests welcome.
+- Design by clicking | Windcraft writes the Tailwind for you.
 - Catch your train | NJNavigator plans NJ and NYC trips.
 - Copy here, paste there | Clipboard Sync is out, fully encrypted.
-- Say hi | Got a question or an idea? My inbox is open.
+- Talk to your laptop | AURA answers out loud, with no cloud.
 
 ## To do
 - [x] Finish my master's
-- [x] Open source Windcraft
+- [x] Launch Windcraft
 - [x] Ship a Figma plugin
 - [x] Launch Cuecast
 - [ ] Put cuecast-mcp on npm
-- [ ] Record more demos
 - [ ] Join your team
