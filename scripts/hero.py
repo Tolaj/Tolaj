@@ -8,7 +8,7 @@ PAL = {"y": "#FFD766", "p": "#FFB09C", "g": "#A9DFC0", "b": "#A5CDF5", "v": "#CD
 def head(D, a, b, sub, s1=96, s2=38):
     w = width(a+b, s1); x0 = 450-w/2
     D.raw(f'<clipPath id="w"><rect class="wipe" x="{x0-10:.0f}" y="0" width="{w+20:.0f}" height="125"/></clipPath><g clip-path="url(#w)"><path class="fi" d="{text(a, x0+width(a,s1)/2, 88, s1)}"/><path class="fc" d="{text(b, x0+width(a,s1)+width(b,s1)/2, 88, s1)}"/></g>')
-    D.write(sub, 450, 138, s2, .9)
+    D.write(sub, 450, 148, s2, .9)
 
 
 def tag(D, s, cx, cy, t, size=27, color=None, rot=0):
@@ -70,7 +70,9 @@ def napper(D, t):
 
 def hero():
     D = Drawing(); L = D.line
-    head(D, "Hi, I'm ", "Swapnil.", "I build every layer, from the first click to the database.")
+    head(D, "Hi, I'm ", "Swapnil.", "I design agentic systems end to end: MCP tools, RAG,", s2=36)
+    D.write("LLM gateway, guardrails, evals and observability.", 450, 190, 36, 1.1)
+    D.raw('<g transform="translate(0 48)">')
     # wires first, so boxes sit on top
     wires = [bez((216,380),(290,380),(258,262),(322,262)), dense([(488,262),(556,262)]), bez((700,250),(724,250),(716,232),(742,232)), bez((700,290),(728,290),(712,384),(742,384))]
     for i, p in enumerate(wires): L(p, 2.2+i*.3, .4, "c", 3.5, .8)
@@ -96,7 +98,8 @@ def hero():
         D.raw(f'<g class="mv" opacity="0">{art}<animateMotion path="{d}" dur="{LOOP}s" begin="{START}s" repeatCount="indefinite" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;{a};{z};1"/><animate attributeName="opacity" dur="{LOOP}s" begin="{START}s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0;{a};{z}"/></g>')
     for s, x, y in (("my QA team",114,468),("what you see",406,376)): D.write(s, x, y, 30, 2.6)
     D.write("what makes it work", 709, 488, 30, 3.8)
-    D.save("hero", 900, 504, "Hi, I'm Swapnil. I build every layer, from the first click to the database.", BASE + LOOP_CSS)
+    D.raw("</g>")
+    D.save("hero", 900, 552, "Hi, I'm Swapnil. I design agentic systems end to end: MCP tools, RAG, LLM gateway, guardrails, evals and observability.", BASE + LOOP_CSS)
 
 
 hero()
