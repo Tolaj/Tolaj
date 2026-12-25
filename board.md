@@ -13,7 +13,6 @@ To do:   "- [ ] task" or "- [x] finished task". Use "### Name" for a heading. Th
 - Talk to your laptop | AURA answers out loud, with no cloud.
 
 ## To do
-- [x] Finish my master's
 - [x] Launch Windcraft
 - [x] Ship a Figma plugin
 - [x] Launch Cuecast
